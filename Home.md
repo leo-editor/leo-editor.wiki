@@ -1,1 +1,1 @@
-Welcome to the leo-editor wiki!
+Please see Leo's homepage: http://leoeditor.com/
