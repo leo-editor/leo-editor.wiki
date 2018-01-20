@@ -26,6 +26,11 @@ Remove `–depth 1`_ if you want the full history (larger download).
 
 ``git log`` or ``git rev-parse HEAD``
 
+Run Leo
+-------
+
+``python3 ~/src/leo-editor/launchLeo.py``
+
 For contributors
 ----------------
 
