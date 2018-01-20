@@ -1,4 +1,4 @@
-Make sure you have the dependencies: http://leoeditor.com/installing.html
+Make sure you have the [[dependencies]].
 
 For Windows you will need: http://gitforwindows.org
 
