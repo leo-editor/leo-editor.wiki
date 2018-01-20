@@ -1,0 +1,43 @@
+For non-contributing testers
+----------------------------
+
+**clone:**
+
+::
+
+    mkdir src
+    cd src
+    git clone --depth 1 https://github.com/leo-editor/leo-editor.git
+
+Remove `–depth 1`_ if you want the full history (larger download).
+
+**update:**
+
+::
+
+    cd ~/src/leo-editor
+    git pull
+
+**get the current commit id:**
+
+``git log`` or ``git rev-parse HEAD``
+
+For contributors
+----------------
+
+-  https://help.github.com/articles/fork-a-repo/
+-  https://help.github.com/articles/syncing-a-fork/
+-  https://help.github.com/articles/setting-your-commit-email-address-in-git/
+-  https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell
+-  https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository
+-  https://help.github.com/articles/about-pull-requests/
+
+More information
+----------------
+
+-  https://git-scm.com/docs
+-  https://git-scm.com/book/en/v2
+-  https://help.github.com/
+-  https://stackoverflow.com/tags/git/info
+
+.. _–depth 1: https://linuxhint.com/git-shallow-clone-and-clone-depth/
