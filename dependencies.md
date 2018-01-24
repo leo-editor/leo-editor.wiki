@@ -6,8 +6,9 @@
 
 
 **openSUSE:**
-
-`zypper in python3 python3-qt5`
-
-- https://software.opensuse.org/package/python3
-- https://software.opensuse.org/package/python3-qt5
+```
+su -
+zypper in python3
+exit
+pip3 install --user PyQt5
+```
